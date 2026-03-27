@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Full-Stack Blog App
 
-## Getting Started
+A **full-stack blog application** built with **Next.js**, **Tailwind CSS**, **Node.js**, **MongoDB**, **Mongoose**, **Axios** and **React-Toastify**. This project allows users to view blogs, subscribe to updates, and provides an admin panel to manage blogs and subscriptions.  
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **Blog Page** – Display a list of all published blogs with dynamic routes for each blog post.  
+- **Admin Page** – Secure dashboard to manage blogs and view subscriptions.  
+- **Add Blog Feature** – Admin can add new blog posts with title, description, category, and optional images.  
+- **Subscription Form** – Visitors can subscribe using their email to get blog updates.  
+- **Subscription List** – Admin can view all subscribers in one place.  
+- **Notifications** – Uses **React-Toastify** to show success/error messages for actions like adding a blog or subscribing.  
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🛠 Technologies Used
 
-## Learn More
+- **Frontend:**  
+  - [Next.js](https://nextjs.org/) – React framework for server-side rendering and routing.  
+  - [Tailwind CSS](https://tailwindcss.com/) – Utility-first CSS framework for responsive design.  
+  - [Axios](https://axios-http.com/) – For making HTTP requests from the frontend.  
+  - [React-Toastify](https://fkhadra.github.io/react-toastify/) – For showing notifications.  
 
-To learn more about Next.js, take a look at the following resources:
+- **Backend:**  
+  - [Node.js](https://nodejs.org/) – JavaScript runtime for server-side logic.  
+  - [Mongoose](https://mongoosejs.com/) – ODM to interact with MongoDB.  
+  - [Express](https://expressjs.com/) – Simplified API routing (if used).  
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Database:**  
+  - [MongoDB](https://www.mongodb.com/) – NoSQL database for storing blogs and subscriptions.  
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## ⚡ Project Structure

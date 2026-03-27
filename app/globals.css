@@ -1,26 +1,106 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+
+@utility header-section{
+  @apply py-5 px-5 md:px-12 lg:px-28 
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+@utility header-container{
+  @apply flex justify-between items-center 
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+@utility logo-icon{
+  @apply w-[130px] sm:w-auto 
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@utility header-get-start-btn{
+  @apply flex items-center gap-2 font-medium py-1 px-3 sm:py-3 sm:px-6 border border-solid border-black shadow-[-7px_7px_0px_#000000]
+}
+
+/* hero-sec  */
+
+@utility hero-text-container{
+  @apply text-center my-8
+}
+
+@utility hero-heading{
+  @apply text-3xl sm:text-5xl font-medium
+}
+
+@utility hero-slogan-text{
+  @apply mt-10 max-w-[740px] m-auto text-sm sm:text-base
+}
+
+@utility hero-form{
+  @apply flex justify-between max-w-[500px] scale-75 sm:scale-100 mx-auto mt-10 border-2 border-black shadow-[-7px_7px_0px_#000000]
+}
+
+@utility hero-input-of-email{
+@apply pl-4 outline-none 
+}
+
+@utility hero-subscribe-btn {
+  @apply py-4 px-4 sm:px-8 active:bg-gray-600 active:text-white
+}
+
+/* blog-card */
+
+@utility blog-card-container{
+  @apply max-w-[330px] sm:max-w-[300px] bg-white border border-black hover:shadow-[-7px_7px_0px_#000000]
+}
+
+@utility blog-card-category{
+  @apply ml-5 mt-5 px-1 inline-block bg-black text-white text-sm
+}
+
+@utility blog-card-title{
+  @apply mb-2 text-lg font-medium tracking-tight text-gray-900
+}
+
+@utility blog-card-description{
+  @apply mb-3 text-sm tracking-tight text-gray-700
+}
+
+/* blog-list */
+
+@utility blog-list-container{
+  @apply flex flex-wrap justify-around gap-1 gap-y-10 mb-16 xl:mx-24
+}
+
+.scrollbar-hide::-webkit-scrollbar{
+  display:none
+}
+.scrollbar-hide{
+  -ms-overflow-style :none;
+  scrollbar-width:none;
+
+}
+
+.blog-content{
+  padding:36px 0;
+
+}
+
+.blog-content b{
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.blog-content p{
+  margin-bottom: 10px ;
+}
+.blog-content h1{
+  margin-bottom: 10px ;
+  font-weight: 600;
+  font-size :26px;
+}
+.blog-content h2{
+  margin-bottom: 10px ;
+  font-weight: 500;
+  font-size :22px;
+}
+.blog-content h3{
+  margin-bottom: 10px ;
+  font-weight: 500;
+  font-size :18px;
 }
